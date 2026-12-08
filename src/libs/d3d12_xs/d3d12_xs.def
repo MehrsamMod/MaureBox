@@ -1,0 +1,17 @@
+LIBRARY d3d12_xs
+EXPORTS
+    D3D10CreateBlob
+    D3D12CreateDevice
+    D3D12CreateRootSignatureDeserializer
+    D3D12CreateVersionedRootSignatureDeserializer
+    D3D12EnableExperimentalFeatures
+    D3D12GetDebugInterface
+    D3D12SerializeRootSignature
+    D3D12SerializeVersionedRootSignature
+    D3D12XboxCreateDevice
+    D3D12XboxEnableMemoryProfiling
+    D3D12XboxGetProcessDebugFlags
+    D3D12XboxSetProcessDebugFlags
+    D3D12XboxUnloadDriverModule
+    D3DConfigureVirtualMemory
+    D3DFlushEntireCpuCache
