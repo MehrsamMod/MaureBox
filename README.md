@@ -4,6 +4,8 @@ Porting tool to port Xbox Series games to Windows PC.
 
 No games at this stage can run, yet. Game compatibility will not be posted.
 
+The only thing we have is shims for the OS, And only we shimed: `d3d12_xs`, `xmem` and `xg_xs`.
+
 # Disclaimer
 
 This project is not affiliated with or endorsed by Microsoft.
